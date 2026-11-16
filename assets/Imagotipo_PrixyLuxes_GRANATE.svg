@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="100%" height="100%">
+  <defs>
+    <path id="estrella" d="M 0,-58 C 4,-20 16,-6 36,0 C 16,6 4,20 0,58 C -4,20 -16,6 -36,0 C -16,-6 -4,-20 0,-58 Z" fill="#800000"/>
+  </defs>
+  <text x="325" y="122" font-family="'Century Gothic', 'Montserrat', 'Segoe UI', sans-serif" font-size="68" font-weight="600" text-anchor="end" letter-spacing="6" fill="#000000">PRIXY</text>
+  <use href="#estrella" x="395" y="100"/>
+  <use href="#estrella" x="505" y="100"/>
+  <use href="#estrella" x="450" y="100" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#estrella" x="450" y="100"/>
+  <text x="575" y="122" font-family="'Century Gothic', 'Montserrat', 'Segoe UI', sans-serif" font-size="68" font-weight="600" text-anchor="start" letter-spacing="6" fill="#000000">LUXES</text>
+</svg>

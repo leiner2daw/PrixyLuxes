@@ -1,0 +1,334 @@
+/** FONTS  */
+/* Regular (400) */
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Medium (500) */
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* SemiBold (600) */
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* Bold (700) */
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/** GLOBAL */
+:root {
+    --BORDEAUX-V1: #800000;
+    --BORDEAUX-V2: #550000;
+    --BORDEAUX-V3: #3d0000;
+    --BROKEN-WHITE: #FAFAFA;
+    --BLACK: #000000;
+    --GRAY: #6B5E5E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.titulo-seccion {
+    font-size: 20px;
+    margin-bottom: 1em;
+    color: var(--BORDEAUX-V1);
+}
+
+.seccion {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2em;
+    scroll-margin-top: 6em;
+}
+
+body {
+    font-family: 'Google Sans', sans-serif;
+    background-color: var(--BROKEN-WHITE);
+    font-weight: 400;
+    font-size: 15px;
+    /* Tamaño móvil para párrafos */
+    line-height: 1.5;
+}
+
+/* Predefined (Mobile) */
+h1 {
+    font-size: 30px;
+    /* Bold */
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 22px;
+    /* SemiBold */
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 18px;
+    /* Medium */
+    font-weight: 500;
+}
+
+p {
+    font-size: 15px;
+    /* Regular */
+    font-weight: 400;
+}
+
+/* Clase para etiquetas y precios */
+.text-small {
+    font-size: 12px;
+    font-weight: 600;
+    /* SemiBold */
+}
+
+/* Elements Style */
+.btn {
+    background-color: var(--BORDEAUX-V1);
+    color: var(--BROKEN-WHITE);
+    border: none;
+    border-radius: 0.5em;
+    padding: 12px 24px;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+    background-color: var(--BORDEAUX-V2);
+    transform: scale(1.02);
+}
+
+.btn:active {
+    background-color: var(--BORDEAUX-V3);
+    transform: scale(0.97);
+}
+
+.btn-disabled {
+    background-color: #e0e0e0;
+    color: #9e9e9e;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: not-allowed;
+}
+
+.buscador {
+    background-color: var(--BROKEN-WHITE);
+    border: 1px solid #e0e0e0;
+    border-radius: 0.75em;
+    padding: 0.75em 1em;
+    font-size: 1em;
+    width: 75%;
+    max-width: 40em;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buscador:focus {
+    border: 1px solid var(--BORDEAUX-V1);
+    box-shadow: 0 0 10px 5px rgba(128, 0, 0, 0.15);
+}
+
+.catalogo {
+    column-width: 220px;
+    gap: 24px;
+    max-width: 900px;
+    width: 100%;
+}
+
+.catalogo .btn {
+    display: block;
+    column-span: all;
+    margin: 2em auto 0;
+}
+
+.tarjeta-alojamiento {
+    display: inline-block;
+    width: 100%;
+    break-inside: avoid;
+    margin-bottom: 24px;
+
+    background-color: var(--BROKEN-WHITE);
+    border: 1px solid var(--BORDEAUX-V1);
+    border-radius: 0.75em;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.075);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.5s ease;
+}
+
+.tarjeta-alojamiento.oculto {
+    display: none;
+}
+
+.tarjeta-alojamiento.filtrada {
+    display: none;
+}
+
+.tarjeta-alojamiento img {
+    border-radius: 0.75em;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.tarjeta-info {
+    padding: 1em;
+}
+
+.catalogo:hover .tarjeta-alojamiento {
+    opacity: 0.35;
+    transform: scale(0.98);
+}
+
+.catalogo .tarjeta-alojamiento:hover {
+    opacity: 1;
+    transform: scale(1.02);
+}
+
+.catalogo .tarjeta-alojamiento:active {
+    transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.nombre-villa {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 0.5em 0;
+}
+
+.precio-villa {
+    color: var(--BORDEAUX-V1);
+    font-weight: 700;
+    margin: 0;
+}
+
+.btn-visitar {
+    width: 100%;
+    margin-top: 1em;
+    padding: 0.6em;
+    background-color: transparent;
+    border: 1px solid var(--BORDEAUX-V1);
+    border-radius: 0.5em;
+    color: var(--BORDEAUX-V1);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-visitar:hover {
+    background-color: var(--BORDEAUX-V1);
+    color: var(--BROKEN-WHITE);
+}
+
+.sin-resultados {
+    padding: 2em 0;
+    text-align: center;
+    color: var(--GRAY);
+}
+
+/** PÁGINAS INTERIORES */
+.pagina {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8em 1.5em 4em;
+}
+
+.contenido-pagina {
+    width: 100%;
+    max-width: 720px;
+    background-color: var(--BROKEN-WHITE);
+    border: 1px solid var(--BORDEAUX-V1);
+    border-radius: 1em;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.075);
+    padding: 2.5em;
+    overflow-wrap: break-word;
+}
+
+.contenido-centrado {
+    max-width: 560px;
+    text-align: center;
+}
+
+.contenido-pagina h1 {
+    color: var(--BORDEAUX-V1);
+    margin-bottom: 1em;
+}
+
+.contenido-pagina h2 {
+    color: var(--BORDEAUX-V1);
+    margin: 1.5em 0 0.5em;
+    scroll-margin-top: 5em;
+}
+
+.contenido-pagina p {
+    margin-bottom: 1em;
+}
+
+.contenido-pagina ul {
+    margin: 0 0 1em 1.25em;
+}
+
+.contenido-pagina li {
+    margin-bottom: 0.5em;
+}
+
+.contenido-pagina a {
+    color: var(--BORDEAUX-V1);
+}
+
+.contenido-pagina .btn {
+    display: inline-block;
+    margin-top: 1em;
+    font-size: 1em;
+    color: var(--BROKEN-WHITE);
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 6em 1em 3em;
+    }
+
+    .contenido-pagina {
+        padding: 1.5em;
+    }
+
+    .contenido-pagina .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}

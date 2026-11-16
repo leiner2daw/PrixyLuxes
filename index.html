@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIXY LUXES by Leiner X.</title>
+
+    <link rel="icon" href="assets/favicon_PrixyLuxes.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/index.css">
+
+</head>
+
+<body>
+    <header>
+        <a href="#"><img src="assets/icons/profile.svg" width="30px" alt="profile-icon"></a>
+
+        <div>
+            <img src="assets/Isotipo_PrixyLuxes_noBG_GRANATE.svg" alt="Isotipo de Prixy Luxes" width="75px">
+        </div>
+
+        <button class="btnIcon" id="btnMenu" type="button">
+            <img src="assets/icons/menu.svg" width="30px" alt="menu-icon">
+        </button>
+    </header>
+
+    <nav id="menu-lateral" class="menu-lateral">
+        <a href="#catalogo">Catálogo</a>
+        <a href="construccion.html">Sobre nosotros</a>
+        <a href="construccion.html">Afiliación</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="soporte.html">Contacto</a>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <video id="miVideo" src="assets/vid/handbrake_Ai Bgprixyluxes.mp4" autoplay muted loop playsinline></video>
+            <button class="btnIcon" id="btnPause" type="button">
+                <img src="assets/icons/btnPause.svg" width="30" alt="Pause Button">
+                <!-- JS: Funcion pausa video -->
+            </button>
+            <h1 class="title">¿A DÓNDE VAMOS?</h1>
+
+            <input type="text" class="buscador" id="buscador" placeholder="Destino...">
+        </div>
+
+        <div class="seccion" id="catalogo">
+            <h2 class="titulo-seccion">Catálogo</h2>
+            <div class="catalogo">
+                <div class="tarjeta-alojamiento">
+                    <img src="assets/rooms/room1.webp" alt="Imagen de Villa Serena">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Villa Serena</h3>
+                        <p class="precio-villa">850€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+                <div class="tarjeta-alojamiento">
+                    <img src="assets/rooms/room2.webp" alt="Imagen de Palacio Real">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Palacio Real</h3>
+                        <p class="precio-villa">1200€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+                <div class="tarjeta-alojamiento">
+                    <img src="assets/rooms/room3.webp" alt="Imagen de Atico Esmeralda">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Atico Esmeralda</h3>
+                        <p class="precio-villa">980€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+                <div class="tarjeta-alojamiento">
+                    <img src="assets/rooms/room4.webp" alt="Imagen de Villa Colon">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Villa Colon</h3>
+                        <p class="precio-villa">650€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+                <div class="tarjeta-alojamiento">
+                    <img src="assets/rooms/room5.webp" alt="Imagen de Palacio Vendetta">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Palacio Vendetta</h3>
+                        <p class="precio-villa">2000€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+                <div class="tarjeta-alojamiento">
+                    <img src="assets/rooms/room6.webp" alt="Imagen de Atico Paradise">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Atico Paradise</h3>
+                        <p class="precio-villa">780€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-alojamiento oculto">
+                    <img src="assets/rooms/room1.webp" alt="Imagen de Villa Aurora">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Villa Aurora</h3>
+                        <p class="precio-villa">1500€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-alojamiento oculto">
+                    <img src="assets/rooms/room2.webp" alt="Imagen de Palacio Miramar">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Palacio Miramar</h3>
+                        <p class="precio-villa">1750€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-alojamiento oculto">
+                    <img src="assets/rooms/room4.webp" alt="Imagen de Casa del Lago">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Casa del Lago</h3>
+                        <p class="precio-villa">1100€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-alojamiento oculto">
+                    <img src="assets/rooms/room5.webp" alt="Imagen de Suite Horizonte">
+                    <div class="tarjeta-info">
+                        <h3 class="nombre-villa">Suite Horizonte</h3>
+                        <p class="precio-villa">1350€ / noche</p>
+                        <button class="btn-visitar" type="button">Visitar</button>
+                    </div>
+                </div>
+
+                <button class="btn" id="btnMas" type="button">Más</button>
+
+            </div>
+
+            <p class="sin-resultados" id="sinResultados" hidden>No encontramos alojamientos con ese nombre.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2>PRIXY LUXES</h2>
+                <p>Sé el único de tú clase.</p>
+            </div>
+
+            <div class="footer-links-container">
+                <a href="construccion.html" class="footer-btn">SOBRE NOSOTROS</a>
+                <a href="construccion.html" class="footer-btn">AFILIACIÓN</a>
+                <a href="soporte.html" class="footer-btn">SOPORTE</a>
+                <a href="legal.html" class="footer-btn">LEGAL</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-nav">
+                <a href="construccion.html">NEWSLETTER</a>
+                <a href="soporte.html">CONTACTO</a>
+                <a href="legal.html#cookies">COOKIES</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/leomessi/?hl=es" target="_blank">INSTAGRAM</a>
+                <a href="https://www.youtube.com/user/LeoMessi" target="_blank">YOUTUBE</a>
+                <a href="https://www.tiktok.com/@vegetta777?lang=es" target="_blank">TIKTOK</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

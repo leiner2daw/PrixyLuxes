@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>UI Kit Prixy Luxes</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 32px;
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #fafafa;
+            color: #1a1414;
+        }
+
+        .seccion {
+            margin-bottom: 48px;
+        }
+
+        .titulo-seccion {
+            font-size: 20px;
+            margin-bottom: 16px;
+            color: #800000;
+        }
+
+        .fila-botones {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .boton-primario {
+            background-color: #800000;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .boton-primario:hover {
+            background-color: #550000;
+            transform: scale(1.02);
+        }
+
+        .boton-primario:active {
+            background-color: #3d0000;
+            transform: scale(0.97);
+        }
+
+        .boton-deshabilitado {
+            background-color: #e0e0e0;
+            color: #9e9e9e;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: not-allowed;
+        }
+
+        .campo-buscador {
+            background-color: #ffffff;
+            border: 1px solid #d8d0d0;
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-size: 15px;
+            width: 280px;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .campo-buscador:focus {
+            border: 2px solid #800000;
+            box-shadow: 0 0 0 5px rgba(128, 0, 0, 0.15);
+        }
+
+        .rejilla-catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+            max-width: 900px;
+        }
+
+        .tarjeta-alojamiento {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.075);
+            transition: transform 0.25s ease, opacity 0.25s ease;
+            cursor: pointer;
+        }
+
+        .rejilla-catalogo:hover .tarjeta-alojamiento {
+            opacity: 0.35;
+            transform: scale(0.98);
+        }
+
+        .rejilla-catalogo .tarjeta-alojamiento:hover {
+            opacity: 1;
+            transform: scale(1.02);
+        }
+
+        .nombre-villa {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 8px 0;
+        }
+
+        .precio-villa {
+            color: #800000;
+            font-weight: 700;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="seccion">
+        <h2 class="titulo-seccion">Botones</h2>
+        <div class="fila-botones">
+            <button class="boton-primario">Reservar</button>
+            <button class="boton-deshabilitado" disabled>Agotado</button>
+        </div>
+    </div>
+
+    <div class="seccion">
+        <h2 class="titulo-seccion">Formulario y Buscador</h2>
+        <input type="text" class="campo-buscador" placeholder="Buscar destino...">
+    </div>
+
+    <div class="seccion">
+        <h2 class="titulo-seccion">Microinteraccion de Catalogo</h2>
+        <div class="rejilla-catalogo">
+            <div class="tarjeta-alojamiento">
+                <h3 class="nombre-villa">Villa Serena</h3>
+                <p class="precio-villa">850 euros / noche</p>
+            </div>
+            <div class="tarjeta-alojamiento">
+                <h3 class="nombre-villa">Palacio Real</h3>
+                <p class="precio-villa">1200 euros / noche</p>
+            </div>
+            <div class="tarjeta-alojamiento">
+                <h3 class="nombre-villa">Atico Esmeralda</h3>
+                <p class="precio-villa">980 euros / noche</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
