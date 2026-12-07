@@ -1,5 +1,5 @@
 // Menú lateral
-const menu = document.getElementById('menu-lateral');
+const menu = document.querySelector('.menu-lateral');
 const btn = document.getElementById('btnMenu');
 
 btn.addEventListener('click', () => {
