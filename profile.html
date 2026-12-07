@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - PRIXY LUXES</title>
+
+    <link rel="icon" href="assets/favicon_PrixyLuxes.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/profile.css">
+</head>
+
+<body>
+    <header>
+        <a href="profile.html"><img src="assets/icons/profile.svg" width="30" alt="Icono de perfil"></a>
+
+        <a href="index.html">
+            <img class="isotipo" src="assets/Isotipo_PrixyLuxes_noBG_GRANATE.svg" alt="Isotipo de Prixy Luxes"
+                width="75">
+            <img class="imagotipo" src="assets/Imagotipo_PrixyLuxes_GRANATE.svg" alt="Imagotipo de Prixy Luxes"
+                width="200">
+        </a>
+
+        <button class="btnIcon" id="btnMenu" type="button">
+            <img src="assets/icons/menu.svg" width="30" alt="Icono de menu">
+        </button>
+    </header>
+
+    <nav id="menuLateral" class="menu-lateral">
+        <a href="index.html#catalogo">Catálogo</a>
+        <a href="construccion.html">Sobre nosotros</a>
+        <a href="construccion.html">Afiliación</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="soporte.html">Contacto</a>
+    </nav>
+
+    <main class="contenedor-perfil">
+        <aside class="barra-lateral-perfil">
+            <div class="cabecera-lateral">
+                <h1>Perfil</h1>
+                <button class="btnIcon" id="btnAlternarBarra" type="button">
+                    <img src="assets/icons/sidebar.svg" width="20" alt="Alternar barra lateral">
+                </button>
+            </div>
+
+            <nav class="navegacion-perfil">
+                <button class="tab-perfil activo" type="button" data-seccion="sobre-mi">
+                    <img class="avatar-mini" src="assets/img/profile.webp" alt="Foto de Leiner">
+                    <span>Sobre mi</span>
+                </button>
+
+                <button class="tab-perfil" type="button" data-seccion="mapa-viajes">
+                    <img src="assets/icons/globe.svg" width="24" alt="Icono mapa">
+                    <span>Mapa de viajes</span>
+                </button>
+
+                <button class="tab-perfil" type="button" data-seccion="contactos">
+                    <img src="assets/icons/contacts.svg" width="24" alt="Icono contactos">
+                    <span>Contactos</span>
+                </button>
+            </nav>
+        </aside>
+
+        <section class="contenido-perfil" id="seccionSobreMi">
+            <div class="cabecera-seccion-perfil">
+                <h2>Sobre mí</h2>
+                <button class="btn-editar" id="btnEditarPerfil" type="button">Editar</button>
+            </div>
+
+            <article class="tarjeta-usuario">
+                <div class="usuario-principal">
+                    <div class="contenedor-avatar">
+                        <img class="avatar-grande" src="assets/img/profile.webp" alt="Foto de perfil de Leiner">
+                        <span class="insignia-verificado">
+                            <img src="assets/icons/shield-check.svg" width="16" alt="Verificado">
+                        </span>
+                    </div>
+                    <h3 class="nombre-usuario">Leiner</h3>
+                    <p class="ubicacion-usuario">Ciutadella de Menorca, Espana</p>
+                </div>
+
+                <div class="usuario-estadisticas">
+                    <div class="dato-estadistica">
+                        <strong class="numero-estadistica">67</strong>
+                        <span class="etiqueta-estadistica">Viaje</span>
+                    </div>
+                    <div class="dato-estadistica">
+                        <strong class="numero-estadistica">0</strong>
+                        <span class="etiqueta-estadistica">Evaluaciones</span>
+                    </div>
+                    <div class="dato-estadistica">
+                        <strong class="numero-estadistica">1</strong>
+                        <span class="etiqueta-estadistica">año en Prixy Luxes</span>
+                    </div>
+                </div>
+            </article>
+
+            <ul class="lista-detalles-usuario">
+                <li>
+                    <img src="assets/icons/briefcase.svg" width="20" alt="Icono trabajo">
+                    <span>Trabajo: Tecnico Informatico</span>
+                </li>
+                <li>
+                    <img src="assets/icons/clock.svg" width="20" alt="Icono tiempo">
+                    <span>Dedico mucho tiempo a: Informatica</span>
+                </li>
+                <li>
+                    <img src="assets/icons/cake.svg" width="20" alt="Icono nacimiento">
+                    <span>Naci en: los 00</span>
+                </li>
+                <li>
+                    <img src="assets/icons/graduation.svg" width="20" alt="Icono estudios">
+                    <span>Estudie en: IES Joan Ramis i Ramis</span>
+                </li>
+                <li>
+                    <img src="assets/icons/music-note.svg" width="20" alt="Icono estudios">
+                    <span>Canción favorita: EARFQUAKE by Tyler, The Creator</span>
+                </li>
+                <li>
+                    <img src="assets/icons/talent.svg" width="20" alt="Icono estudios">
+                    <span>Mi talento más tonto: Distinguir móviles</span>
+                </li>
+                <li>
+                    <img src="assets/icons/language.svg" width="20" alt="Icono estudios">
+                    <span>Idiomas: Español e Inglés</span>
+                </li>
+                <li>
+                    <img src="assets/icons/shield-check.svg" width="20" alt="Icono verificacion">
+                    <a href="#verificacion" class="enlace-verificado">Identidad verificada</a>
+                </li>
+            </ul>
+
+            <button class="btn-secundario" id="btnMostrarTodo" type="button">Mostrar todo</button>
+
+            <hr class="separador-perfil">
+
+            <div class="bloque-sellos">
+                <h3>Mis sellos de viaje</h3>
+                <div class="lista-sellos">
+                    <div class="sello-viaje">
+                        <span class="sello-titulo">Madrid</span>
+                        <div class="sello-centro">
+                            <span class="text-small">ES</span>
+                            <img src="assets/icons/madrid-stamp.svg" width="48" alt="Sello de Madrid">
+                            <img src="assets/Isotipo_PrixyLuxes_noBG_GRANATE.svg" width="16" alt="Marca">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2>PRIXY LUXES</h2>
+                <p>Se el unico de tu clase.</p>
+            </div>
+
+            <div class="footer-links-container">
+                <a href="construccion.html" class="footer-btn">SOBRE NOSOTROS</a>
+                <a href="construccion.html" class="footer-btn">AFILIACION</a>
+                <a href="soporte.html" class="footer-btn">SOPORTE</a>
+                <a href="legal.html" class="footer-btn">LEGAL</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-nav">
+                <a href="construccion.html">NEWSLETTER</a>
+                <a href="soporte.html">CONTACTO</a>
+                <a href="legal.html#cookies">COOKIES</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/leomessi/?hl=es" target="_blank">INSTAGRAM</a>
+                <a href="https://www.youtube.com/user/LeoMessi" target="_blank">YOUTUBE</a>
+                <a href="https://www.tiktok.com/@vegetta777?lang=es" target="_blank">TIKTOK</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
