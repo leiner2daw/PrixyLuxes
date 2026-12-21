@@ -16,7 +16,7 @@
 * **Perfiles de usuario:** [Perfil de Google](https://google.com) / [Perfil de Airbnb](https://airbnb.es)
 
 ## 💻 Mockups
-* Revisar cómo implementar mockups: [MacBook Pro Mockup Set (Behance)](https://behance.net|gmail+mockup+free+mockups&l=6)
+* Revisar cómo implementar mockups: [MacBook Pro Mockup Set (Behance)](https://www.behance.net/gallery/258141289/MacBook-Pro-Mockup-Set-R04?tracking_source=search_projects|macbook&l=0)
 
 ## ✅ Añadidos pendientes
 - **Autenticación:** Crear botones de "Iniciar sesión" y "Registrarse" en la página de inicio, junto con sus respectivas páginas.
