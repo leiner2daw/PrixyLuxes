@@ -243,6 +243,9 @@ p {
     font-weight: 600;
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease;
+    display: block;
+    text-align: center;
+    text-decoration: none;
 }
 
 .btn-visitar:hover {
@@ -367,6 +370,10 @@ header {
     font-size: 2.5rem;
     text-transform: uppercase;
     padding: 0.4em 0;
+}
+
+.menu-lateral a:hover {
+    color: var(--BORDEAUX-V1)
 }
 
 .btnIcon {

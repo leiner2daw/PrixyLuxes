@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/** FONTS */
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Google Sans';
+    src: url('../assets/fonts/static/GoogleSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@theme {
+    --font-sans: 'Google Sans', sans-serif;
+    --color-bordeaux-v1: #800000;
+    --color-bordeaux-v2: #550000;
+    --color-bordeaux-v3: #3d0000;
+    --color-broken-white: #FAFAFA;
+    --color-black: #000000;
+    --color-gray: #6B5E5E;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-broken-white font-sans text-black text-[15px] leading-[1.5];
+    }
+}
+
+@layer components {
+
+    /** HEADER */
+    .menu-lateral {
+        @apply fixed inset-[1em] top-[6.5em] z-2000 flex flex-col justify-center p-[2em] rounded-[1em] border border-gray bg-gray/50 backdrop-blur-[8px] translate-y-[-120%] transition-transform duration-500 ease-in-out [&.abierto]:translate-y-0 overflow-y-auto;
+    }
+
+    @media (max-height: 540px) {
+        .menu-lateral {
+            @apply justify-start;
+        }
+    }
+
+    .btnIcon {
+        @apply bg-transparent border-0 rounded-[50%] cursor-pointer;
+    }
+
+    .menu-lateral-btn {
+        @apply text-broken-white no-underline text-[1.5rem] sm:text-[2.5rem] uppercase py-[0.4em] px-0 hover:text-bordeaux-v1 transition-colors;
+    }
+
+    /** FOOTER */
+    .footer-btn {
+        @apply block w-full bg-[#171717] hover:bg-gray border border-gray text-broken-white no-underline py-[12px] px-[16px] text-center transition-colors duration-500 ease-in-out rounded-[1em];
+    }
+
+    .footer-socials-btn {
+        @apply text-broken-white no-underline text-[0.75rem] font-bold tracking-[0.1em] transition-colors duration-150 ease-in-out hover:text-gray;
+    }
+}
