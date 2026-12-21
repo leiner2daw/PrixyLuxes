@@ -70,6 +70,26 @@
         @apply text-broken-white no-underline text-[1.5rem] sm:text-[2.5rem] uppercase py-[0.4em] px-0 hover:text-bordeaux-v1 transition-colors;
     }
 
+    .btn-primario {
+        @apply bg-bordeaux-v1 hover:bg-bordeaux-v2 active:bg-bordeaux-v3 text-broken-white font-semibold rounded-lg transition-colors cursor-pointer;
+    }
+
+    .btn-borde {
+        @apply border border-bordeaux-v1 text-bordeaux-v1 hover:bg-bordeaux-v1 hover:text-broken-white font-semibold rounded-lg transition-colors cursor-pointer;
+    }
+
+    .titulo-seccion {
+        @apply text-[20px] font-semibold text-bordeaux-v1 mb-5;
+    }
+
+    .avatar {
+        @apply rounded-full bg-black shrink-0 object-cover;
+    }
+
+    .header-flotante {
+        @apply fixed inset-x-0 top-0 m-4 px-4 py-1 flex justify-between items-center gap-4 border border-gray bg-gray/50 rounded-[1em] backdrop-blur-[8px] z-3000;
+    }
+
     /** FOOTER */
     .footer-btn {
         @apply block w-full bg-[#171717] hover:bg-gray border border-gray text-broken-white no-underline py-[12px] px-[16px] text-center transition-colors duration-500 ease-in-out rounded-[1em];
@@ -78,4 +98,6 @@
     .footer-socials-btn {
         @apply text-broken-white no-underline text-[0.75rem] font-bold tracking-[0.1em] transition-colors duration-150 ease-in-out hover:text-gray;
     }
+
+
 }
