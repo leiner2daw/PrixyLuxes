@@ -79,3 +79,25 @@ if (buscador && sinResultados) {
         }
     });
 }
+
+function vincularFechas(idEntrada, idSalida) {
+    const entrada = document.getElementById(idEntrada);
+    const salida = document.getElementById(idSalida);
+
+    if (!entrada || !salida) return;
+
+    const hoy = new Date().toLocaleDateString('en-CA');
+    entrada.min = hoy;
+    salida.min = hoy;
+
+    entrada.addEventListener('change', () => {
+        salida.min = entrada.value || hoy;
+
+        if (salida.value && salida.value < salida.min) {
+            salida.value = '';
+        }
+    });
+}
+
+vincularFechas('header-entrada', 'header-salida');
+vincularFechas('llegada', 'salida');
